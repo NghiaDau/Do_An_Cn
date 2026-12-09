@@ -1,5 +1,4 @@
 """Cây thuật ngữ IT soạn tay (gộp vào taxonomy cùng ESCO bởi build_taxonomy.py).
-
 T(tên, [alias], *con): cạnh đi từ chung -> cụ thể. Thêm kỹ năng/alias ở đây rồi chạy lại
 scripts/build_taxonomy.py để dựng lại app/data/taxonomy.json.
 """

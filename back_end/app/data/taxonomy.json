@@ -3783,3 +3783,14 @@
     }
   ]
 }
+
+ {
+            "id": "f753af7e-ef51-59af-bb86-c768b9d43040",
+            "exp_years": 5,
+            "keyword": "Golang",
+            "english_level": "fluent",
+            "english_level_num": 5,
+            "company": "Zimad",
+            "position": "Backend Engineer (Golang)",
+            "description": "We are looking for a **Backend Software Engineer **that must have some **Golang** experience. This position is remote. The candidate will be responsible for managing various areas of our backend platform, including API integrations with 3rd-party vendors and partners. As a Senior Software Engineer with Rain, you will play a central role as we scale to 1M+ users.Note:** Examples of past work will be required as part of the hiring process\r\n\r\nA Bachelor’s degree in Computer Science or equivalent combination of technical education and work experience.\r\n7+ years of Software Development experience\r\n\r\n\r\n**Company Benefits include:**\r\n\r\nOfficial employment, competitive salary\r\nFlexible working hours\r\nRemote work\r\nMedical insurance, English courses, participation in specialized events (conferences, seminars, trainings) at the expense of the company\r\nOf couse, opportunity for professional growth and career development and a friendly team:)"
+        },

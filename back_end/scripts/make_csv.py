@@ -20,8 +20,8 @@ def main():
 
     df = df[COLUMNS]
     df["Long Description"] = df["Long Description"].astype("string").str.strip()
-    df = df.replace(r"^\s*$", pd.NA, regex=True)  # chuỗi rỗng coi như null
-    df = df.dropna(subset=COLUMNS)  # bỏ dòng có bất kỳ trường cần lấy bị null
+    df = df.replace(r"^\s*$", pd.NA, regex=True)
+    df = df.dropna(subset=COLUMNS)
     df = df.drop_duplicates(subset="id")
 
     df.to_csv(args.out, index=False, encoding="utf-8")
