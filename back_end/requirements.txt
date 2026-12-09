@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pandas
+sentence-transformers
+chromadb
+networkx
+tqdm
+einops
+pyarrow
+pytest
+pymupdf
+google-genai
+python-multipart
